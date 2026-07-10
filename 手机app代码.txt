@@ -1,10 +1,10 @@
 <script>
 (() => {
     const CONFIG = {
-        PRODUCT_ID: 'o11b3RtaKl',
-        DEVICE_NAME: 'xiaoche_001',
-        TOKEN: 'version=2018-10-31&res=products%2Fo11b3RtaKl&et=1785513600&method=md5&sign=IRds1f18B3BKROsqKVh8Sg%3D%3D',
-        WEATHER_KEY: 'SJaXB1XzyYz4SeTqF',
+        PRODUCT_ID: 'YOUR_PRODUCT_ID',
+        DEVICE_NAME: 'YOUR_DEVICE_NAME',
+        TOKEN: 'YOUR_ONENET_TOKEN',
+        WEATHER_KEY: 'YOUR_WEATHER_KEY',
         API_BASE: 'https://iot-api.heclouds.com'
     };
 
